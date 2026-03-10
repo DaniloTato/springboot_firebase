@@ -32,7 +32,7 @@ out/
 /application.yml
 
 # If you store secrets (like Firebase) in resources, ignore them
-/src/main/resources/firebase/*.json
+firebase-service.json
 
 # -----------------------------
 # OS files
